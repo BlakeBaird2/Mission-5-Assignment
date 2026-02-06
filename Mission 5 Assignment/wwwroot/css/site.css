@@ -1,0 +1,283 @@
+/* ===========================
+   BASE STYLES
+   =========================== */
+
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+/* Focus styles for buttons and form controls */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+/* Remove bottom spacing from body */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Form placeholder styling */
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color);
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+/* ===========================
+   HEADER STYLES
+   =========================== */
+
+.header-container {
+    background-color: white;
+    padding: 20px 0;
+    border-bottom: 2px solid #dee2e6; /* Clean separator line */
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Logo left, nav right */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+    /* Container for icon and title */
+    .header-content > div:first-child {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+/* Header icon styling */
+.header-icon {
+    width: 50px;
+    height: 50px;
+}
+
+/* Site title styling */
+.site-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Navigation bar styling */
+.navbar {
+    background-color: transparent !important;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+/* Navigation list styling */
+.navbar-nav {
+    display: flex;
+    flex-direction: row; /* Horizontal layout */
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    align-items: center;
+}
+
+/* Individual nav items */
+.nav-item {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+}
+
+/* Navigation links */
+.nav-link {
+    color: #333 !important;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0 !important;
+    display: inline-block;
+}
+
+    /* Hover effect for nav links */
+    .nav-link:hover {
+        color: #0066cc !important;
+    }
+
+/* ===========================
+   HOME PAGE STYLES
+   =========================== */
+
+.home-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Main heading on home page */
+.main-heading {
+    text-align: center;
+    color: #333;
+    margin-top: 60px; /* Extra space above heading */
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+/* Content sections on home page */
+.intro-section,
+.second-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Snowboarding images */
+.snow-image {
+    display: block;
+    margin: 40px auto; /* Space above and below, centered */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Paragraph text styling */
+.intro-section p,
+.second-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    margin: 20px auto;
+    max-width: 800px; /* Keep text from getting too wide */
+}
+
+/* Navigation section styling */
+.navigation-section {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+    /* Button styling in navigation section */
+    .navigation-section .btn {
+        padding: 15px 40px;
+        font-size: 1.2rem;
+    }
+
+/* ===========================
+   FOOTER STYLES
+   =========================== */
+
+.site-footer {
+    background-color: #f8f9fa;
+    border-top: 2px solid #dee2e6;
+    padding: 20px 0;
+    margin-top: 50px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+/* Footer text styling */
+.footer-content p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* ===========================
+   CALCULATOR PAGE STYLES
+   =========================== */
+
+.calculator-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Calculator page heading */
+.page-heading {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Calculator intro text */
+.calc-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Calculator form container */
+.calculator-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Form group spacing */
+.form-group {
+    margin-bottom: 20px;
+}
+
+    /* Form labels */
+    .form-group label {
+        font-weight: bold;
+        color: #333;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+/* Form input fields */
+.form-control {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+    /* Form input focus state */
+    .form-control:focus {
+        outline: none;
+        border-color: #0066cc;
+        box-shadow: 0 0 5px rgba(0, 102, 204, 0.3);
+    }
+
+/* Error message styling */
+.error-message {
+    color: #dc3545; /* Red color for errors */
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Large button styling */
+.btn-lg {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.2rem;
+    margin: 20px 0;
+}

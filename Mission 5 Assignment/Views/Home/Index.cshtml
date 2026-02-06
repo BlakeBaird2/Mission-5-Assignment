@@ -1,0 +1,57 @@
+﻿@{
+    /* Set the page title that appears in the browser tab */
+    ViewData["Title"] = "Snowboarding Tutor";
+}
+
+<!-- Main container for home page content -->
+<div class="home-container">
+
+    <!-- Page heading -->
+    <h1 class="main-heading">Welcome to Snowboarding Lessons!</h1>
+
+    <!-- First content section with image and introduction -->
+    <div class="intro-section">
+        <img src="~/img/SkiLift.jpeg" alt="Snowboarding action" class="snow-image" height="375" />
+
+        <p>
+            Snowboarding is one of the best winter sports out there! Whether you're
+            carving down steep mountain slopes or learning your first turns on the bunny hill,
+            there's nothing like the feeling of gliding through fresh powder.
+        </p>
+
+        <p>
+            This is my second season snowboarding and I love sharing my passion with others. From solo runs with
+            my airpods in and a good playlist to shredding with a big group of friends the sport offers different
+            styles and experiences for everyone. As your tutor I can help you progress at your own pace and build
+            confidence on the mountain, if you want to see why snowboarding is the best winter
+            sport, more fun than skiing especially, then follow me!
+        </p>
+    </div>
+
+    <!-- Second content section with image and benefits -->
+    <div class="second-section">
+        <img src="~/img/SnowboardSelfie.jpeg" alt="Snowboarding mountain view" class="snow-image" height="400" />
+
+        <p>
+            Learning to snowboard opens up a whole new world of winter adventure. You'll develop
+            physical fitness, challenge yourself mentally, and join an amazing community of riders
+            that all share the same love of the mountains' fresh powder.
+            Plus, once you get the hang of it, you'll have a lifetime skill that brings joy
+            every winter season!
+        </p>
+
+        <p>
+            Ready to get started? Check out my tutoring calculator to see how affordable
+            personalized lessons can be. I offer flexible scheduling and can meet you at
+            your favorite local mountain in Utah County!
+        </p>
+    </div>
+
+    <!-- Navigation button to calculator page -->
+    <div class="navigation-section">
+        <a href="@Url.Action("Calculator", "Home")" class="btn btn-primary btn-lg">
+            Calculate Lesson Cost
+        </a>
+    </div>
+
+</div>
